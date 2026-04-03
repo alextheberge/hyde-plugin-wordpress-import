@@ -1,0 +1,48 @@
+{
+  "name": "wordpress-import",
+  "version": "1.0.0",
+  "author": "HydeUI Team",
+  "entry_point": "main.lua",
+  "required_api": "1",
+  "enabled": true,
+  "permissions": [
+    "log",
+    "commands",
+    "storage",
+    "ui",
+    "site_fs",
+    {
+      "type": "http",
+      "scope": {
+        "domains": [
+          "*"
+        ]
+      }
+    },
+    {
+      "type": "exec",
+      "scope": {
+        "commands": [
+          "curl",
+          "wget",
+          "pandoc"
+        ]
+      }
+    }
+  ],
+  "dependencies": [],
+  "capabilities": [
+    "import",
+    "wordpress",
+    "migration"
+  ],
+  "resources": {
+    "memory_mb": 256,
+    "storage_mb": 100,
+    "timeout_ms": 120000,
+    "cpu_percent": 75
+  },
+  "id": "hyde.wordpress-import",
+  "description": "Migrate WordPress content to Jekyll with XML or REST API import",
+  "homepage": "https://github.com/alextheberge/hyde-plugin-wordpress-import"
+}

@@ -1,0 +1,115 @@
+{
+  "$schema": "https://mvs.dev/schema/v1",
+  "identity": {
+    "mvs": "0.1.1-plugin-abi",
+    "arch": 0,
+    "feat": 1,
+    "prot": 1,
+    "cont": "plugin-abi"
+  },
+  "compatibility": {
+    "host_range": {
+      "min_prot": 0,
+      "max_prot": 3
+    },
+    "extension_range": {
+      "min_prot": 0,
+      "max_prot": 3
+    },
+    "legacy_shims": []
+  },
+  "capabilities": {},
+  "ai_contract": {
+    "tool_schema_version": 1,
+    "tool_schema_hash": "",
+    "required_model_capabilities": [],
+    "provided_model_capabilities": [],
+    "prompt_contract_id": "default"
+  },
+  "environment": {
+    "profiles": [
+      "plugin-abi"
+    ],
+    "runtime_constraints": {}
+  },
+  "evidence": {
+    "feature_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "protocol_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "public_api_hash": "3c1415812f0edbaa120eff6e2fa8d0f070047eb234b9a7bbbbdc294382d6082f",
+    "feature_inventory": [],
+    "protocol_inventory": [],
+    "public_api_inventory": [
+      {
+        "file": "main.lua",
+        "signature": "lua:function configure_import(json_payload)"
+      },
+      {
+        "file": "main.lua",
+        "signature": "lua:function escape_yaml(str)"
+      },
+      {
+        "file": "main.lua",
+        "signature": "lua:function html_to_markdown(html)"
+      },
+      {
+        "file": "main.lua",
+        "signature": "lua:function import_from_api(json_payload)"
+      },
+      {
+        "file": "main.lua",
+        "signature": "lua:function import_from_xml(json_payload)"
+      },
+      {
+        "file": "main.lua",
+        "signature": "lua:function import_page(repo, page)"
+      },
+      {
+        "file": "main.lua",
+        "signature": "lua:function import_post(repo, post)"
+      },
+      {
+        "file": "main.lua",
+        "signature": "lua:function on_command(name, json_payload)"
+      },
+      {
+        "file": "main.lua",
+        "signature": "lua:function on_load()"
+      },
+      {
+        "file": "main.lua",
+        "signature": "lua:function on_unload()"
+      },
+      {
+        "file": "main.lua",
+        "signature": "lua:function parse_import_output(output)"
+      },
+      {
+        "file": "main.lua",
+        "signature": "lua:function reset_stats()"
+      },
+      {
+        "file": "main.lua",
+        "signature": "lua:function show_status(json_payload)"
+      },
+      {
+        "file": "main.lua",
+        "signature": "lua:function strip_html(str)"
+      }
+    ]
+  },
+  "history": [
+    {
+      "mvs": "0.1.1-plugin-abi",
+      "arch": 0,
+      "feat": 1,
+      "prot": 1,
+      "cont": "plugin-abi",
+      "reasons": [
+        "Feature incremented due to @mvs-feature set drift (example source: unknown source).",
+        "Protocol incremented due to @mvs-protocol surface drift (example source: unknown source).",
+        "Protocol incremented due to public API signature drift (example source: main.lua)."
+      ],
+      "changed_at_unix": 1775250484
+    }
+  ]
+}
